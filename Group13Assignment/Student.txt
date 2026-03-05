@@ -1,0 +1,2 @@
+student ID, student IC, parent name, parent phone number, address, subject1, subject2, subject3, level, date of enrolment, status
+s012345,012355689,uncle ali,013168421,taman teknologi malaysia ,SAINS,SAINS,BAHASA MELAYU,FORM 1,2025/7/29, in progress

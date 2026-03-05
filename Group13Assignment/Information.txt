@@ -1,0 +1,8 @@
+username,day,time,subject
+s012345,monday,9:00AM,Math
+s012345,tuesday,11:00AM,English
+s012345,wednesday,2:00PM,Computer Science
+s012345,monday,10:00AM,Biology
+s01234,tuesday,1:00PM,Chemistry
+s01234,friday,9:00AM,History
+s97737,111,111,111

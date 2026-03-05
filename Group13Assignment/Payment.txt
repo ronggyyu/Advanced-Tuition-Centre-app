@@ -1,0 +1,2 @@
+student ID,subject1,subject1 amount(RM), subject2, subject2 amount(RM), subject3, subject3 amount(RM), level(form1-5),month paid, total amount per month(RM), unpaid amount(RM)
+s012345,SAINS,120,SAINS,120,BAHASA MELAYU,120,FORM 1,8.0,360.0,0.0

@@ -1,0 +1,13 @@
+===== ADVANCED TUITION CENTRE =====
+Receipt for Payment
+
+Student ID   : s012345
+Subject      : SAINSSAINSBAHASA MELAYU
+Level        : FORM 1
+Amount Paid (RM) : 360.0
+Paid Month   : 8.0
+Date         : 2025-08-12
+Remaining Due(RM): 0.0
+
+Thank you!
+===================================
